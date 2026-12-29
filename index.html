@@ -1,0 +1,16 @@
+---
+title: Home
+---
+<h1>{{ site.tagline }}</h1>
+<p class="lead">{{ site.intro }}</p>
+{% if site.google_play_link != "" or site.app_store_link != "" %}<p>{% if site.google_play_link != "" %}<a class="button" href="{{ site.google_play_link }}">Get it on Google Play</a> {% endif %}{% if site.app_store_link != "" %}<a class="button" href="{{ site.app_store_link }}">Download on the App Store</a>{% endif %}</p>{% else %}<p class="soon">Coming soon to Android and iPhone</p>{% endif %}
+<h2>What you can do</h2>
+<ul class="types">
+<li class="quest"><strong>Quest</strong> Pick a goal, follow the steps and record how you get there.</li>
+<li class="travel"><strong>Travel</strong> Plan a trip and finish with a scrapbook of it.</li>
+<li class="competition"><strong>Competition</strong> Challenge your friends and see who wins.</li>
+<li class="community"><strong>Community</strong> Join a ready-made quest that anyone can do.</li>
+</ul>
+<p>You choose who can see each quest you make. {{ site.app_name }} is for people aged {{ site.minimum_age }} or over.</p>
+<h2>Need help?</h2>
+<p>Visit the <a href="support.html">support page</a> or email <a href="mailto:{{ site.support_email }}">{{ site.support_email }}</a>.</p>

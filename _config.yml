@@ -1,0 +1,30 @@
+# ─────────────────────────────────────────────────────────────
+#  CHANGE THESE. Every page updates by itself.
+#  Keep the quote marks. Wait a minute or two after saving.
+# ─────────────────────────────────────────────────────────────
+
+app_name: "QUEST"
+owner_name: "Joshua Gustave Middleton"
+support_email: "questqueries101@gmail.com"
+minimum_age: "16"
+last_updated: "29 December 2026"
+
+# The words on the home page
+tagline: "Set a goal. Share the journey."
+intro: "Turn your goals into quests, record your progress with photos, and do it with friends."
+
+# How quickly you aim to look at reports
+report_time: "24 hours"
+
+# Once the app is in the stores, paste its links between the quote marks.
+# While they are empty, the home page says "Coming soon".
+google_play_link: ""
+app_store_link: ""
+
+# ─────────────────────────────────────────────────────────────
+#  Leave everything below alone.
+# ─────────────────────────────────────────────────────────────
+exclude: [README.md]
+defaults:
+  - scope: {path: ""}
+    values: {layout: page}

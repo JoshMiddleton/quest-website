@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page.title }} | {{ site.app_name }}</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="./">{{ site.app_name }}</a>
+<nav aria-label="Pages"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></header>
+<main>
+{{ content }}
+</main>
+<footer><p><a href="privacy.html">Privacy policy</a> <a href="terms.html">Terms of use</a> <a href="child-safety.html">Child safety</a> <a href="delete-account.html">Delete your account</a></p>
+<p>Contact: <a href="mailto:{{ site.support_email }}">{{ site.support_email }}</a></p></footer>
+</body>
+</html>
