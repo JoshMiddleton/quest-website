@@ -2,7 +2,7 @@
 title: Privacy policy
 ---
 <h1>Privacy policy</h1>
-<p class="meta">Last updated: {{ site.last_updated }}</p>
+<p class="meta">Last updated: 2 January 2027</p>
 <p class="lead">This page explains what {{ site.app_name }} collects, why, who can see it, who else handles it, and the choices you have.</p>
 <div class="note"><strong>The short version</strong><ul>
 <li>You choose who can see each quest. Your name, username, profile photo and bio can be seen by anyone signed in to {{ site.app_name }}.</li>
@@ -24,13 +24,15 @@ title: Privacy policy
 <li><strong>"About you" answers, if you choose to add them:</strong> age range, where you're based, fitness level, activities, equipment, limits, travel style, budget, dietary needs, work, skills and a free-text note. Some of these could say something about your health or beliefs, so only add what you're happy for us to store.</li>
 <li><strong>Map pins:</strong> where a quest happens, and any label you write.</li>
 <li><strong>Reports and blocks:</strong> what you reported and why, with a copy of the reported content, and the people you've blocked.</li>
-<li><strong>What you agreed to:</strong> when you accept our terms or allow AI planning, we save your answer, the version you saw, the time, the kind of phone and the app version.</li></ul>
+<li><strong>What you agreed to:</strong> when you accept our terms or allow AI planning, we save your answer, the version you saw, the time, the kind of phone and the app version.</li>
+<li><strong>Your age check:</strong> before you use {{ site.app_name }} we ask for the month and year you were born. Your phone uses them to work out whether you're old enough. We don't keep the month or year themselves. We keep whether you're old enough and when you answered. If you're not old enough yet, we also keep the date you can try again, which indirectly shows the month and year you were born.</li></ul>
 <h3>What the app creates</h3>
 <p>Points, streaks and missed-day records, your Activity list, and a count of how many place searches you make each day.</p>
 <h3>Technical details</h3>
 <p>Like any online service, our providers receive your IP address, device and app details and the time of each request.</p>
+<p>If the app crashes, it may send a short error message and technical details about your phone. See Expo and Google in section 8.</p>
 <h3>What stays on your phone</h3>
-<p>Your sign-in session, day or night setting, saved posts, highlights, muted quests and some small settings are kept on your phone.</p>
+<p>Your sign-in session, day or night setting, saved posts, highlights, muted quests, a copy of your age check answer and some small settings are kept on your phone. If the age check says you can't use {{ site.app_name }} yet, every phone you use that account on also keeps the date you can try again, with an internal account ID, even after you sign out or delete your account. Until that date, those phones also stop any other account that hasn't passed the age check. A phone keeps this until that account passes the age check on it, or the app's data is removed from it. On Android, your phone's backup may keep a copy and bring it back if you reinstall.</p>
 
 <h2>3. Who can see what</h2>
 <div class="scroll"><table><tr><th>Information</th><th>Who can see it</th></tr>
@@ -42,7 +44,8 @@ title: Privacy policy
 <tr><td>Messages</td><td>The people in the chat. Messages are not end-to-end encrypted</td></tr>
 <tr><td>"About you" answers and your block list</td><td>Only you in the app</td></tr>
 <tr><td>Points total</td><td>Not shown on other people's profiles, although another signed-in user could find it by technical means</td></tr>
-<tr><td>Reports</td><td>Only us. We don't tell the person you reported that it was you</td></tr></table></div>
+<tr><td>Reports</td><td>Only us. We don't tell the person you reported that it was you</td></tr>
+<tr><td>Your age check answer and, if "not yet", the date you can try again</td><td>Only us. It isn't shown to other people.</td></tr></table></div>
 <p>We run the service, so we can access information in our database when we need to, for example to look into a report or fix a fault.</p>
 <div class="note" id="photos"><strong>Photos and videos</strong><p>The app only shows a photo or video to people who are allowed to see it. But the file's link is not password protected: <strong>anyone who has the exact link can open it, even without an account and even if your quest or account is private.</strong> Some phones also save the place a photo was taken inside the file. Please don't post anything you wouldn't want opened by someone who was sent the link.</p></div>
 
@@ -72,15 +75,16 @@ title: Privacy policy
 <tr><td>To run your account, quests, posts, chats, points and reminders</td><td>We need to, to provide the service you signed up for</td></tr>
 <tr><td>AI planning, phone location, camera, and optional "About you" answers</td><td>Your consent, which you can withdraw</td></tr>
 <tr><td>To prevent misuse, handle reports, fix faults and keep records of what you agreed to</td><td>Our legitimate interest in running a safe, working service</td></tr>
-<tr><td>To meet online safety, data protection and other legal duties</td><td>Legal obligation</td></tr></table></div>
+<tr><td>To meet online safety, data protection and other legal duties</td><td>Legal obligation</td></tr>
+<tr><td>To check you're old enough to use {{ site.app_name }}, and to stop the check being got round on the same phone</td><td>Our legitimate interest in keeping {{ site.app_name }} to people aged {{ site.minimum_age }} or over</td></tr></table></div>
 
 <h2>8. Who else handles your information</h2>
 <div class="scroll"><table><tr><th>Who</th><th>What for</th></tr>
 <tr><td><a href="https://supabase.com/privacy">Supabase</a></td><td>Our database, file storage and sign-in. It handles everything in section 2 except what stays on your phone</td></tr>
-<tr><td><a href="https://policies.google.com/privacy">Google</a></td><td>Maps, place search and Google sign-in. Where the map is Google's, Google receives your IP address, device details and the area you view. Place searches go through our server with the text you typed and a rounded nearby point, without your name or account</td></tr>
+<tr><td><a href="https://policies.google.com/privacy">Google</a></td><td>Maps, place search and Google sign-in. Where the map is Google's, Google receives your IP address, device details, the area you view, a random ID for the map on that installation, and crash details if the map part of the app fails. Place searches go through our server with the text you typed and a rounded nearby point, without your name or account</td></tr>
 <tr><td><a href="https://www.apple.com/legal/privacy/">Apple</a></td><td>Apple sign-in, and Apple Maps on some iPhone versions</td></tr>
 <tr><td><a href="https://www.anthropic.com/legal/privacy">Anthropic</a></td><td>AI planning, as described in section 6</td></tr>
-<tr><td><a href="https://expo.dev/privacy">Expo</a></td><td>App updates. It receives your IP address, app details and a random ID for that installation</td></tr>
+<tr><td><a href="https://expo.dev/privacy">Expo</a></td><td>App updates. It receives your IP address, app details and a random ID for that installation. If the app crashed, it may also receive the start of the error message the next time you open the app</td></tr>
 <tr><td>Your phone's lookup service</td><td>Turning the places in a trip into map positions</td></tr></table></div>
 <p>The map and place search include Google Maps features and content. Using them is subject to the <a href="https://maps.google.com/help/terms_maps/">Google Maps additional terms</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 <p>We may also share information if the law requires it, or to protect someone from serious harm.</p>
@@ -94,14 +98,18 @@ title: Privacy policy
 <li><strong>Place positions from Google:</strong> up to 30 days, unless refreshed. Pins you place by hand stay until you remove them.</li>
 <li><strong>Place search counts:</strong> about 7 days.</li>
 <li><strong>Deleted quests:</strong> your points history keeps the quest's name, and trip journal pages may remain, visible only to you. Some uploaded files may also remain in storage until you delete your account or ask us to remove them.</li>
-<li><strong>Backups and technical logs:</strong> a limited time, set by our providers.</li></ul>
+<li><strong>Backups and technical logs:</strong> a limited time, set by our providers.</li>
+<li><strong>Your age check:</strong> until your account is deleted. If the answer was "not yet", we may delete the account after a month (see section 12), and every phone you used that account on also keeps the date, as described in section 2.</li></ul>
 
 <h2 id="rights">11. Your rights</h2>
 <p>You can ask us for a copy of your information, or ask us to correct it, delete it, limit how we use it or move it elsewhere. You can object to how we use it, and withdraw consent at any time. Email <a href="mailto:{{ site.support_email }}">{{ site.support_email }}</a>. We'll reply within one month. We may need to check that the account is yours.</p>
 <p><strong>Complaints:</strong> email us with "Data complaint" in the subject. We'll confirm we've received it within 30 days, look into it and tell you the outcome. You can also complain to the <a href="https://ico.org.uk/make-a-complaint/">Information Commissioner's Office</a> at any time.</p>
 
 <h2>12. Children</h2>
-<p>{{ site.app_name }} is for people aged {{ site.minimum_age }} or over. If you think someone younger has an account, email <a href="mailto:{{ site.support_email }}">{{ site.support_email }}</a> and we'll look into it and delete the account if needed.</p>
+<p>{{ site.app_name }} is for people aged {{ site.minimum_age }} or over. Before you can use it, we ask for the month and year you were born, including if you already have an account. If the answer doesn't show you've already turned 16 (including when your 16th birthday is this month), you can't use {{ site.app_name }} yet and can try again later.</p>
+<p>While you wait, the account isn't hidden. Its name, username and anything it already shared can still be seen as before, and you can't open Settings to change them. You can delete the account on the screen that says you can't use {{ site.app_name }} yet, or email us to delete it or remove something.</p>
+<p>We may delete an account that the age check has stopped, in the same way as when you delete it yourself, once it has been stopped for a month. If the date you can try again is less than a month away, or passed less than a month ago, we wait until a month after that date.</p>
+<p>If you think we've got it wrong, for example you typed the wrong date or someone else answered on your phone, email <a href="mailto:{{ site.support_email }}">{{ site.support_email }}</a>. If you think someone younger has an account, email us and we'll look into it and delete the account if needed.</p>
 
 <h2>13. Security</h2>
 <p>Information is encrypted while it travels between the app and our servers, and database rules limit who can see it. No service can promise to be completely secure.</p>
